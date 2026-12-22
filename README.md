@@ -1,5 +1,7 @@
 # RokidAPKs-iOS
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 Install APKs on Rokid AR glasses from an **iPhone** over Wi-Fi — no USB cable, no Android phone required.
 
 ---
